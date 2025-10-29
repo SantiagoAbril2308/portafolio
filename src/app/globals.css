@@ -24,3 +24,22 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+/* src/app/globals.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* * AÑADE O MODIFICA ESTE BLOQUE
+ * Esto asegura que el fondo de TODA la ventana del navegador sea oscuro.
+ */
+body {
+  /* Usaremos un color muy oscuro, similar al bg-gray-900 de Tailwind */
+  background-color: #111827; /* O usa un valor más oscuro como #000000 */
+  color: #d1d5db; /* Opcional: Asegura que el texto que no está en el contenedor sea claro */
+  line-height: 1.6;
+}
+
+/* El resto de tus estilos globales van aquí... */
