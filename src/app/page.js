@@ -11,7 +11,7 @@ export default function HomePage() {
       
       {/* Header: Quitamos 'border-b border-gray-700' */}
       <header className="bg-gray-800 text-white p-6 text-center">
-        <h1 className="text-4xl md:text-5xl font-extrabold mb-4">Hola.</h1>
+        <h1 className="text-4xl md:text-5xl font-extrabold mb-4">Santiago Abril</h1>
         <p className="text-lg md:text-xl text-gray-300">Aquí hay más de lo que necesitas saber sobre mí.</p>
         
         {/* Navbar */}
@@ -19,7 +19,8 @@ export default function HomePage() {
           <a href="#quien-soy" className="text-gray-300 hover:text-blue-400 mx-4 transition duration-300 text-lg">Quién soy yo</a>
           <a href="#herramientas" className="text-gray-300 hover:text-blue-400 mx-4 transition duration-300 text-lg">Herramientas</a>
           <a href="#proyectos" className="text-gray-300 hover:text-blue-400 mx-4 transition duration-300 text-lg">Proyectos</a>
-          <a href="#descargar-cv" className="text-blue-400 hover:text-blue-300 mx-4 transition duration-300 font-semibold text-lg">Descargar CV</a> 
+          <a href="#descargar-cv" className="text-gray-300 hover:text-blue-300 mx-4 transition duration-300 font-semibold text-lg">Descargar CV</a> 
+          <a href="#contactame" className="text-gray-300 hover:text-red-400 mx-4 transition duration-300 font-semibold text-lg">Contáctame</a>
         </nav>
       </header>
 

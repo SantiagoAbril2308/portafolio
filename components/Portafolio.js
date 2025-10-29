@@ -101,6 +101,37 @@ export default function Portafolio() {
           Descargar Hoja de Vida (PDF)
         </a>
       </section>
+      {/* 5. 🆕 NUEVA SECCIÓN: CONTÁCTAME */}
+      <section id="contactame" className="bg-gray-900 text-center p-10 md:p-16">
+        <h2 className="text-3xl font-semibold text-red-500 mb-8 border-b-2 border-gray-700 pb-3">📧 Contáctame</h2>
+        <p className="text-lg text-gray-400 mb-8">
+          Estoy disponible para oportunidades o simplemente para charlar sobre tecnología. ¡No dudes en contactarme!
+        </p>
+        
+        <div className="flex justify-center flex-wrap gap-6">
+            
+            {/* Tarjeta de Email */}
+            <a href="mailto:santiago.abril-m@uniminuto.edu.co" className="block bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 w-full sm:w-64">
+                <p className="text-3xl mb-2">📧</p>
+                <h4 className="text-xl font-bold text-gray-100 mb-1">Email</h4>
+                <p className="text-blue-400">santiago Abril</p>
+            </a>
+            
+          
+            {/* Tarjeta de GitHub */}
+            <a href="https://github.com/SantiagoAbril2308" target="_blank" rel="noopener noreferrer" className="block bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 w-full sm:w-64">
+                <p className="text-3xl mb-2">🐙</p>
+                <h4 className="text-xl font-bold text-gray-100 mb-1">GitHub</h4>
+                <p className="text-blue-400">SantiagoAbril2308</p>
+            </a>
+
+             <a target="_blank" rel="noopener noreferrer" className="block bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1 w-full sm:w-64">
+                <p className="text-3xl mb-2">📞</p>
+                <h4 className="text-xl font-bold text-gray-100 mb-1">Telefono</h4>
+                <p className="text-blue-400">3112089733</p>
+            </a>
+        </div>
+      </section>
     </>
   );
 }
